@@ -16,6 +16,7 @@
 | 05 | [`05-motion-and-pixelmotion.md`](05-motion-and-pixelmotion.md) | 配置 `motion.json`（MotionVm 表达式）与 `system/motion.json`（PixelMotionSuite 物理动效/Dock/AOD/启动页） |
 | 06 | [`06-system-channels.md`](06-system-channels.md) | 配置系统通道：全局图标、音效、触感、QS 顶栏、UDFPS、锁屏、音量面板、电源菜单 |
 | 07 | [`07-properties-packaging-and-debug.md`](07-properties-packaging-and-debug.md) | 配置 `properties.json` 编辑器可调属性、打包校验、Studio 导入与安全模式排错 |
+| 08 | [`08-statusbar-customization.md`](08-statusbar-customization.md) | 配置 `system/statusbar.json`（`system.statusbar.v1`）：3 区槽位拓扑、挖孔避让、参数化电池/信号/Wi-Fi 几何 |
 
 ---
 
@@ -24,4 +25,4 @@
 - **包格式**：未加密标准 ZIP，后缀 `.prism`，拒绝路径穿越（`..`）、重复键、可执行文件及 XML/SVG 图标。
 - **体积上限**：单 JSON ≤ `128 KiB`；单 AGSL 着色器 ≤ `32 KiB`；单静态资源 ≤ `4 MiB`（单字体 ≤ `16 MiB`）；整包上限 `24 MiB`（含系统图标库/字体时扩展至 `32 MiB`）。
 - **回退保障**：任何缺失字段自动回退默认值；着色器或未知必需能力失败时自动回退 MD3E 基线，绝不导致系统崩溃。
-- **参考范例**：树内 `prism-studio/themes/md3-expressive/`、`win10-metro/`、`hyperos-miuix/`。
+- **参考范例**：树内 `prism-studio/themes/md3-expressive/`、`win10-metro/`、`hyperos-miuix/`，以及状态栏极限范例 `aurora-patches/patches/uwu/prism-statusbar/themes/`（Smartisan OS / Windows 10 Mobile）。
